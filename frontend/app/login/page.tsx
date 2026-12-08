@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { api, setToken } from "@/lib/api";
-import Logo from "@/components/Logo";
+import Logo, { LogoMark } from "@/components/Logo";
 
 export default function LoginPage() {
     const router = useRouter();
@@ -54,9 +54,10 @@ export default function LoginPage() {
 
             <section className="flex items-center justify-center p-6">
                 <form onSubmit={submit} className="w-full max-w-sm space-y-4">
-    <div className="lg:hidden">
-        <Logo />
-    </div>
+   <div className="flex items-center gap-3 pb-2 lg:hidden">
+    <LogoMark className="h-12 w-12" />
+    <span className="text-2xl font-bold tracking-tight">Budget Boss</span>
+</div>
     <h1 className="text-2xl font-bold tracking-tight">
                         {mode === "login" ? "Welcome back" : "Create your account"}
                     </h1>
