@@ -2,7 +2,7 @@
 
 A full-stack personal finance tracker for managing transactions, accounts, budgets, savings goals and debts, with a clean dashboard that shows where your money goes.
 
-**Live demo:** _add your Vercel link here after deploying_
+**Live demo:** https://buget-boss-al-finance-tracker.vercel.app/
 
 ## Features
 
