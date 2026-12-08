@@ -49,12 +49,15 @@ export default function LoginPage() {
                         Log spending, set budgets and track goals in one place.
                     </p>
                 </div>
-                <p className="text-sm text-white/60">Built by Jerry</p>
+                <p className="text-sm text-white/60">Built by Kanak</p>
             </section>
 
             <section className="flex items-center justify-center p-6">
                 <form onSubmit={submit} className="w-full max-w-sm space-y-4">
-                    <h1 className="text-2xl font-bold tracking-tight">
+    <div className="lg:hidden">
+        <Logo />
+    </div>
+    <h1 className="text-2xl font-bold tracking-tight">
                         {mode === "login" ? "Welcome back" : "Create your account"}
                     </h1>
                     <p className="text-sm text-muted">
